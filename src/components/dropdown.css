@@ -1,0 +1,48 @@
+.dropdown-menu {
+    width: auto;
+    position: absolute;
+    top: 80px;
+    list-style: none;
+    text-align: start;
+}
+
+.dropdown-menu li {
+    background: #000;
+    cursor: pointer;
+}
+
+.dropdown-menu li:hover {
+    background: #333;
+}
+
+.drop-menu {
+    display: none;
+}
+
+.menu-items {
+    display: grid;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 35px;
+}
+
+@media screen and (max-width: 1100px) {
+    .dropdown-menu {
+        width: auto;
+        top: 143px;
+        list-style: none;
+        text-align: start;
+        overflow-x: hidden;
+        left: 250px;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .dropdown-menu {
+        top: 20px;
+        left: 0px;
+        position: relative;
+    }
+}
+
+
